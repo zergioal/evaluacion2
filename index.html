@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Evaluacion 2</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<script src="script.js"></script>
+
+<body>
+
+  <div id="contenedor" class="contenedor">
+
+    <header class="header">
+      <nav class="nav">
+        <a href="#" class="logo" aria-label="logo">⌘</a>
+        <ul class="menu">
+          <li><a href="#">Productos</a></li>
+          <li><a href="#">Soluciones</a></li>
+          <li><a href="#">Comunidad</a></li>
+          <li><a href="#">Recursos</a></li>
+          <li><a href="#">Precios</a></li>
+          <li><a href="#">Contacto</a></li>
+
+        </ul>
+        <div class="auth">
+          <a href="#">Iniciar sesión</a>
+          <a href="#">Registrarse</a>
+        </div>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <h1>Tienda Electrónica</h1>
+      <p class="subtitle">MathBytes</p>
+    </section>
+
+    <!-- Formularios superiores (Categorías y Productos) -->
+    <section class="paneles">
+      <div class="panel panel-categorias">
+        <form>
+          <fieldset>
+            <legend>Categorías</legend>
+
+            <label for="cat-nombre">Nombre</label>
+            <div class="input-linea">
+                <input id="cat-nombre" type="text" placeholder="Electrónica" />
+                <button type="button" class="btn-agregar">Agregar</button>
+            </div>
+
+            <label for="cat-desc">Descripción</label>
+            <div class="input-linea">
+                <input id="cat-desc" type="text" placeholder="Electrónica" />
+              <button type="button" class="btn-actualizar">Actualizar</button>
+              <button type="button" class="btn-borrar">Borrar</button>
+            </div>
+          </fieldset>
+        </form>
+      </div>
+
+      <div class="panel panel-productos">
+        <form>
+          <fieldset>
+            <legend>Productos</legend>
+          
+            <label for="prod-nombre">Nombre</label>
+
+            <div class="input-linea">
+              <input id="prod-nombre" type="text" placeholder="Auriculares" />
+              <button type="button" class="btn-agregar">Agregar</button>
+            </div>
+
+            <div class="spacer-small">
+            <label for="prod-precio">Precio</label>
+            <div class="input-linea">
+              <input id="prod-precio" type="number" placeholder="50" />
+            </div>
+            </div>
+        <div class="spacer-small"> 
+            <label for="prod-cat">Categoría</label>
+            <select id="prod-cat">
+              <option>Electrónica</option>
+              <option>Hogar</option>
+              <option>Ropa</option>
+            </select>
+        </div>
+
+
+          </fieldset>
+        </form>
+      </div>
+    </section>
+
+    <!-- Tabla / listado principal -->
+    <section class="tabla">
+      <table>
+        <thead>
+          <tr>
+            <th>Nombre</th>
+            <th>Precio</th>
+            <th>Categoría</th>
+            <th>Acciones</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Auriculares</td>
+            <td>50</td>
+            <td>Electrónica</td>
+            <td>
+              <button type="button" class="btn-actualizar">Actualizar</button>
+              <button type="button" class="btn-borrar">Borrar</button>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="tabla-imagen">
+        <!-- Placeholder para imagen grande detrás de la tabla -->
+        <div class="img-placeholder" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <!-- Bloques de tarjetas (fila vertical) -->
+    <section class="bloque-lista">
+      <header class="bloque-encabezado">
+        <h2>Heading 1</h2>
+        <p class="subheading">Subheading 1</p>
+      </header>
+
+      <article class="card">
+        <div class="card-media"><div class="img-placeholder" aria-hidden="true"></div></div>
+        <div class="card-body">
+          <h3>Title</h3>
+          <p>Body text for whatever you’d like to say. Add main takeaway points, quotes, anecdotes, or even a very very short story.</p>
+          <button type="button">Button</button>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-media"><div class="img-placeholder" aria-hidden="true"></div></div>
+        <div class="card-body">
+          <h3>Title</h3>
+          <p>Body text for whatever you’d like to say. Add main takeaway points, quotes, anecdotes, or even a very very short story.</p>
+          <button type="button">Button</button>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-media"><div class="img-placeholder" aria-hidden="true"></div></div>
+        <div class="card-body">
+          <h3>Title</h3>
+          <p>Body text for whatever you’d like to say. Add main takeaway points, quotes, anecdotes, or even a very very short story.</p>
+          <button type="button">Button</button>
+        </div>
+      </article>
+    </section>
+
+    <!-- Grid de tarjetas (dos filas) -->
+    <section class="bloque-grid">
+      <header class="bloque-encabezado">
+        <h2>Heading 2</h2>
+        <p class="subheading">Subheading 2</p>
+      </header>
+
+      <div class="grid">
+        <!-- 1 -->
+        <article class="mini-card">
+          <div class="mini-media"><div class="img-placeholder"></div></div>
+          <h4>Title</h4>
+          <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Aliquid iure sapiente reprehenderit est aspernatur repellat eius quos asperiores doloremque. Inventore aperiam sapiente officiis cum nostrum iure corporis aliquam. Beatae, magni!</p>
+        </article>
+        <!-- 2 -->
+        <article class="mini-card">
+          <div class="mini-media"><div class="img-placeholder"></div></div>
+          <h4>Title</h4>
+          <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Aliquid iure sapiente reprehenderit est aspernatur repellat eius quos asperiores doloremque. Inventore aperiam sapiente officiis cum nostrum iure corporis aliquam. Beatae, magni!</p>
+        </article>
+        <!-- 3 -->
+        <article class="mini-card">
+          <div class="mini-media"><div class="img-placeholder"></div></div>
+          <h4>Title</h4>
+          <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Aliquid iure sapiente reprehenderit est aspernatur repellat eius quos asperiores doloremque. Inventore aperiam sapiente officiis cum nostrum iure corporis aliquam. Beatae, magni!</p>
+        </article>
+        <!-- 4 -->
+        <article class="mini-card">
+          <div class="mini-media"><div class="img-placeholder"></div></div>
+          <h4>Title</h4>
+          <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Aliquid iure sapiente reprehenderit est aspernatur repellat eius quos asperiores doloremque. Inventore aperiam sapiente officiis cum nostrum iure corporis aliquam. Beatae, magni!</p>
+        </article>
+        <!-- 5 -->
+        <article class="mini-card">
+          <div class="mini-media"><div class="img-placeholder"></div></div>
+          <h4>Title</h4>
+          <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Aliquid iure sapiente reprehenderit est aspernatur repellat eius quos asperiores doloremque. Inventore aperiam sapiente officiis cum nostrum iure corporis aliquam. Beatae, magni!</p>
+        </article>
+        <!-- 6 -->
+        <article class="mini-card">
+          <div class="mini-media"><div class="img-placeholder"></div></div>
+          <h4>Title</h4>
+          <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Aliquid iure sapiente reprehenderit est aspernatur repellat eius quos asperiores doloremque. Inventore aperiam sapiente officiis cum nostrum iure corporis aliquam. Beatae, magni!</p>
+        </article>
+      
+      </div>
+    </section>
+
+    <!-- Pie de página -->
+    <footer class="footer">
+      <div class="social">
+
+        <ul class="social-list">
+          <li><a href="#" aria-label="X">X</a></li>
+          <li><a href="#" aria-label="Instagram">Instagram</a></li>
+          <li><a href="#" aria-label="YouTube">YouTube</a></li>
+          <li><a href="#" aria-label="LinkedIn">LinkedIn</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-grid">
+        <section class="footer-col">
+          <h5>Use cases</h5>
+          <ul>
+            <li><a href="#">UI design</a></li>
+            <li><a href="#">UX design</a></li>
+            <li><a href="#">Wireframing</a></li>
+            <li><a href="#">Diagramming</a></li>
+            <li><a href="#">Brainstorming</a></li>
+            <li><a href="#">Online whiteboard</a></li>
+            <li><a href="#">Team collaboration</a></li>
+          </ul>
+        </section>
+
+        <section class="footer-col">
+          <h5>Explore</h5>
+          <ul>
+            <li><a href="#">Design</a></li>
+            <li><a href="#">Prototyping</a></li>
+            <li><a href="#">Development features</a></li>
+            <li><a href="#">Design systems</a></li>
+            <li><a href="#">Collaboration features</a></li>
+            <li><a href="#">Design process</a></li>
+            <li><a href="#">FigJam</a></li>
+          </ul>
+        </section>
+
+        <section class="footer-col">
+          <h5>Resources</h5>
+          <ul>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Best practices</a></li>
+            <li><a href="#">Colors</a></li>
+            <li><a href="#">Color wheel</a></li>
+            <li><a href="#">Support</a></li>
+            <li><a href="#">Developers</a></li>
+            <li><a href="#">Resource library</a></li>
+          </ul>
+        </section>
+      </div>
+      <p class="copy">© 2025 — Sergio Alcocer</p>
+    </footer>
+
+  </div>
+
+</body>
+</html>
